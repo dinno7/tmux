@@ -22,11 +22,11 @@ git clone https://github.com/dinno7/tmux.git "$TMUX_CONFIG_DIR"
 tmux
 ```
 
-then install plugins with <CTRL-a>
+then install plugins with `<CTRL-I>`
 
 > [!NOTE] Please notice that all main configuration are exists in `$TMUX_CONFIG_DIR/tmux.conf` file
 
-### The default prefix is <CTRL-a>
+### The default prefix is `<CTRL-a>`
 
 # Theme configuration
 
